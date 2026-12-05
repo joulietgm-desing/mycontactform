@@ -1,0 +1,77 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin:0;
+    font-family: Arial, Sans-serif;
+    background:#f1f6fa;
+    color:#20344a;
+}
+header{
+    background:#102b49;
+    color:white;
+    padding: 25px;
+    text-align: center;
+}
+.formulario{
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+}
+.formulario h2{
+    text-align: center;
+}
+label{
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+input, textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border:1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: Arial Sans-serif;
+    font-size:15px;
+}
+textarea{
+    resize: vertical;
+}
+button{
+    width: 100%;
+    margin-top: 20px;
+    background: #087e83;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover{
+    background: #075d65;
+}
+#respuesta{
+    text-align:center;
+    font-weight: bolt;
+    color:#087e83;
+    margin-top:15px;
+
+
+}
+footer{
+    background: #102b49;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+@media(max-width:600px){
+    .formulario{
+        margin: 20px;
+        padding: 20px;
+    }
+}
+

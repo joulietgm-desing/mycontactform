@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>My contact form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My contact form</h1>
+        <p>Me gustaria saber de ti :3/<p>
+    </header>
+    <main>
+        <section class="formulario">
+            <h2>Contáctame</h2>
+            <p>Completa el segundo formulario para enviarme un mensaje</p>
+            <form id="formulario-contacto">
+                <label for="nombre">Nombre completo:</label>   
+                <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+                <label for="correo">Correo electronico:</label>
+                <input type="email" id="correo" placeholder="ejemplo@email.com" required>
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" placeholder="Sobre que deseas escribir" required>
+                <label for="mensaje">Mensaje:</label>
+                <textarea name="" id="mensaje" rows="5" placeholder="Escribe tu mensaje aqui" required></textarea>
+                <button type="submit">Enviar mensaje</button>
+                 <p id="respuesta"></p>
+                
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>My contact form © 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html> 
